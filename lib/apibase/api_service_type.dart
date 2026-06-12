@@ -14,7 +14,7 @@ class ApiServiceType {
       headers: {
         'Accept-Version': 'v1',
         // TODO: Add your Unsplash API key
-        'Authorization': 'Client-ID YOUR_API_KEY',
+        'Authorization': 'Client-ID sYaqMInJdvRntsvMhGjNKapkF4bAjzWVOmt--i-21ss',
       },
     ),
   );
